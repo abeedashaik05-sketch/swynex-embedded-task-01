@@ -1,0 +1,5 @@
+
+test_id,expected,observed,pass_fail,evidence
+T01,"All 24 records should be valid","24 valid, 0 invalid",Pass,"T01_Python_Validation.png"
+T02,"Missing sample_id should be rejected","23 valid, 1 invalid - Missing sample_id",Pass,"T02_Python_Validation.png"
+T03,"Invalid status should be rejected","23 valid, 1 invalid - Invalid status",Pass,"T03_Python_Validation.png"
